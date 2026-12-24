@@ -1,0 +1,17 @@
+{
+  "name": "simulatore-vela-alto-adriatico",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/account.mjs --bundle --minify --format=esm --target=es2022 --outfile=public/account.js",
+    "test": "node test/server.mjs prova"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/identity": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

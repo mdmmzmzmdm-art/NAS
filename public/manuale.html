@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manuale del simulatore di vela</title><link rel="icon" href="icona.svg"><link rel="stylesheet" href="font.css"><link rel="stylesheet" href="pagine.css"></head><body><main><p><a href="./">Torna al simulatore</a> · <a href="manuale-simulatore-vela.pdf" download>Scarica il manuale in PDF</a></p><h1>Manuale del simulatore di vela Alto Adriatico</h1>
+<h2>Primi cinque minuti</h2>
+<p>All’apertura la barca sta già navigando: il timoniere automatico va alla prossima boa e l’equipaggio regola le vele. Puoi guardare, oppure prendere i comandi un pezzo alla volta.</p>
+<ol>
+<li>Apri il <a href="./">simulatore</a>.</li>
+<li>Nella scheda <strong>Regata</strong> scegli barca e percorso, poi premi <strong>Parti da capo</strong>.</li>
+<li>Trascina il dito o il mouse sul mare per girare intorno alla barca. Avvicinati con la rotella o con due dita.</li>
+<li>Muovi il cursore <strong>Timone</strong>: da quel momento timoni tu.</li>
+<li>Per ridare il timone all’automatico, scegli <strong>Timoniere: va alla prossima boa</strong> nella scheda <strong>Vele</strong>.</li>
+<li>Quando ti senti pronto, premi <strong>L’equipaggio regola le vele</strong> e regolale tu.</li>
+</ol>
+<p>Per imparare senza regata, apri <strong>Meteo</strong> e scegli una situazione, per esempio <strong>Bolina 12 nodi</strong>.</p>
+<h2>Leggere lo schermo</h2>
+<p>I tre valori da tenere d’occhio sono <strong>velocità</strong>, <strong>angolo reale</strong> e <strong>% polare</strong>. Se la percentuale scende sotto 90 a lungo, qualcosa è regolato male.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Strumento</th>
+<th>Che cosa indica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Velocità</td>
+<td>Velocità della barca sull’acqua, in nodi</td>
+</tr>
+<tr>
+<td>Vento reale</td>
+<td>Intensità del vento che soffia sul mare, in nodi</td>
+</tr>
+<tr>
+<td>Angolo reale</td>
+<td>Angolo tra la prua e il vento reale</td>
+</tr>
+<tr>
+<td>Apparente</td>
+<td>Vento che senti a bordo, somma di vento reale e avanzamento</td>
+</tr>
+<tr>
+<td>Angolo app.</td>
+<td>Angolo tra la prua e il vento apparente</td>
+</tr>
+<tr>
+<td>VMG</td>
+<td>Velocità guadagnata verso il vento, o sottovento</td>
+</tr>
+<tr>
+<td>Sbandata</td>
+<td>Inclinazione della barca, in gradi</td>
+</tr>
+<tr>
+<td>% polare</td>
+<td>Velocità attuale rispetto a quella del certificato di stazza</td>
+</tr>
+</tbody></table></div>
+<p><strong>Quadrante del vento.</strong> La freccia T è il vento reale, la A il vento apparente. Le due linee dentro lo scafo sono la randa e la vela di prua.</p>
+<p><strong>Bussola.</strong> La rosa gira e la linea rossa in alto resta ferma: il numero al centro è la prua. Il triangolo giallo è la direzione della prossima boa, il cerchietto azzurro la rotta sul fondo. Se il cerchietto si allontana dalla linea rossa, corrente e scarroccio ti stanno spostando. Al binocolo il numero indica dove stai guardando, utile per rilevare fari e cime. Le direzioni sono riferite al nord geografico, senza declinazione magnetica. Due bussole sono montate anche sulla tuga: le vedi dalla vista <strong>Timone</strong> abbassando lo sguardo.</p>
+<p><strong>Viste.</strong> I pulsanti a destra portano la visuale a poppa, al timone, di fianco e dall’alto, oppure al binocolo. Dal timone vedi quello che vedrebbe chi porta la barca.</p>
+<p><strong>Mare.</strong> Le chiazze più scure sono raffiche in arrivo: ti danno qualche secondo per prepararti.</p>
+<h2>Timone e manovre</h2>
+<p>Puoi timonare a mano o lasciare fare al timoniere, che ha tre modi.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Che cosa fa</th>
+<th>Quando usarlo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Va alla prossima boa</td>
+<td>Bordeggia, stramba e cambia vela da solo</td>
+<td>Regate lunghe, o per guardare</td>
+</tr>
+<tr>
+<td>Tiene l’angolo al vento</td>
+<td>Segue i salti di vento</td>
+<td>Per concentrarti sulle vele</td>
+</tr>
+<tr>
+<td>Tiene la rotta</td>
+<td>Mantiene la direzione della bussola</td>
+<td>Traversi e avvicinamenti</td>
+</tr>
+</tbody></table></div>
+<p>Con <strong>−5°</strong> e <strong>+5°</strong> correggi l’angolo o la rotta. Se il timoniere sta andando alla boa, questi pulsanti lo fanno passare all’angolo al vento.</p>
+<p><strong>Virata.</strong> Premi <strong>Vira</strong>. La barca passa con la prua nel vento e perde velocità per una ventina di secondi: non virare se sei già lento, o resti fermo controvento.</p>
+<p><strong>Strambata.</strong> Premi <strong>Stramba</strong>. Con vento forte cazza prima la randa, così il boma fa meno strada. Se il boma passa da solo, il simulatore segnala una strambata involontaria.</p>
+<p><strong>Straorzata.</strong> Con troppa sbandata il timone perde presa e la barca orza da sola. Molla la scotta della randa, cala il carrello sottovento e poggia.</p>
+<h2>Regolare le vele</h2>
+<p>Regola in quest’ordine: prima le scotte, poi carrello e vang, infine carrelli genoa e drizze. Sotto ogni cursore una riga dice se la regolazione va bene o che cosa correggere.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Che cosa cambia</th>
+<th>Vento leggero</th>
+<th>Vento forte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Scotta randa</td>
+<td>Angolo del boma e chiusura della balumina</td>
+<td>Un po’ lascata</td>
+<td>Cazzata, poi lascata nelle raffiche</td>
+</tr>
+<tr>
+<td>Carrello randa</td>
+<td>Sposta il boma fino a 10° per lato senza cambiare lo svergolamento</td>
+<td>Verso sopravvento</td>
+<td>Sottovento</td>
+</tr>
+<tr>
+<td>Vang</td>
+<td>Tiene basso il boma quando la scotta non lo tira più giù</td>
+<td>Quasi molle in bolina</td>
+<td>Più cazzato; al lasco sempre cazzato</td>
+</tr>
+<tr>
+<td>Scotta genoa</td>
+<td>Angolo della vela di prua</td>
+<td>Poco lascata</td>
+<td>Cazzata</td>
+</tr>
+<tr>
+<td>Carrelli genoa</td>
+<td>Avanti chiudono la parte alta della vela, indietro la aprono</td>
+<td>A metà o poco avanti</td>
+<td>Indietro</td>
+</tr>
+<tr>
+<td>Drizze e cunningham</td>
+<td>Portano il grasso della vela verso prua</td>
+<td>Molli</td>
+<td>Tese</td>
+</tr>
+<tr>
+<td>Paterazzo</td>
+<td>Appiattisce la randa e riduce la sbandata</td>
+<td>Molle</td>
+<td>Cazzato</td>
+</tr>
+<tr>
+<td>Mani di terzaroli</td>
+<td>Riducono la superficie della randa</td>
+<td>Nessuna</td>
+<td>1 mano da circa 22 nodi in bolina, 2 da circa 28</td>
+</tr>
+</tbody></table></div>
+<p>Il carrello è il comando più utile nelle raffiche di bolina: calandolo riduci la sbandata senza aprire la vela. In una prova con l’Elan 333 a 24 nodi, tenerlo tutto sopravvento costa circa un nodo e porta la sbandata da 21° a 28°.</p>
+<p><strong>Esercizio.</strong> Scegli <strong>Bolina 24 nodi, 1 mano</strong> e togli la regolazione automatica. Muovi solo il carrello e guarda insieme sbandata e % polare.</p>
+<p><strong>Filetti del genoa.</strong> Se svolazzano quelli sopravvento, cazza o poggia. Se svolazzano quelli sottovento, lasca o orza.</p>
+<h2>Polare e traccia nel tempo</h2>
+<p>La scheda <strong>Polare</strong> mostra se una regolazione ha funzionato. Il punto rosso è la velocità di adesso, la scia rossa è il percorso recente, più chiara dove è più vecchia.</p>
+<p>Sotto, <strong>Velocità nel tempo</strong> confronta la tua velocità (linea piena) con quella della polare per lo stesso vento e angolo (tratteggio). Se le due linee si allontanano stai perdendo velocità; una caduta breve è di solito una virata.</p>
+<ul>
+<li>Scegli il periodo: 2 minuti, 10 minuti, un’ora o tutta la navigazione.</li>
+<li>Premi <strong>Azzera traccia</strong> prima di una prova, cambia una sola regolazione e leggi la media in percentuale.</li>
+<li>La traccia riparte da zero a ogni nuova partenza o cambio di barca.</li>
+</ul>
+<h2>Gennaker</h2>
+<p>Il gennaker rende tra circa 95° e 150° dal vento reale. Più stretto sbanda troppo, più largo resta coperto dalla randa.</p>
+<ol>
+<li>Poggia oltre 95°.</li>
+<li>Premi <strong>Issa gennaker</strong>: l’equipaggio avvolge il genoa da solo. L’issata dura circa 6 secondi.</li>
+<li>Lasca la scotta finché il bordo d’entrata comincia ad arricciarsi, poi cazza un poco.</li>
+<li>Se si sgonfia, poggia o cazza la scotta.</li>
+<li>Prima di orzare per la boa premi <strong>Ammaina gennaker</strong>: servono circa 7 secondi.</li>
+</ol>
+<p>Con 20 nodi o più stai pronto a poggiare nelle raffiche. Il timoniere automatico ammaina il gennaker sopra i 25 nodi.</p>
+<p><strong>Mura del gennaker (tack line).</strong> È la cima che tiene l’angolo basso della vela a prua. La regoli in fondo alla scheda <strong>Vele</strong>, oppure con <strong>J</strong> (cazza) e <strong>U</strong> (lasca).</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Angolo reale</th>
+<th>Mura</th>
+<th>Perché</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>90–95°</td>
+<td>Tutta cazzata</td>
+<td>Tende il bordo d’entrata e permette di stringere</td>
+</tr>
+<tr>
+<td>110°</td>
+<td>Lasca di circa 25 cm</td>
+<td>Comincia a dare profondità</td>
+</tr>
+<tr>
+<td>130°</td>
+<td>Lasca di circa 55 cm</td>
+<td>La vela sale e si gonfia</td>
+</tr>
+<tr>
+<td>150°</td>
+<td>Lasca di circa 85 cm</td>
+<td>La vela esce dalla copertura della randa</td>
+</tr>
+</tbody></table></div>
+<p>Sopra i 16 nodi tienila un po’ più cazzata, per stabilità. Se è troppo lasca il bordo d’entrata balla e il gennaker si sgonfia prima. Nelle prove con 12 nodi, una mura sbagliata costa circa 0,1 nodi: è una rifinitura, prima regola la scotta.</p>
+<h2>Regate e percorsi</h2>
+<p>Puoi scegliere sei percorsi, con l’Elan 333 o con il Comet 910 Plus. I primi cinque sono nella tabella; la Duecento, la più lunga, ha una sezione sua più avanti.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Percorso</th>
+<th>Miglia</th>
+<th>Boe</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Porto Santa Margherita: triangolo costiero</td>
+<td>5,4</td>
+<td>Percorso inventato per l’allenamento</td>
+</tr>
+<tr>
+<td>Venezia: costiera del Lido</td>
+<td>7,8</td>
+<td>Ispirato al <a href="https://www.compagniadellavela.org/wp-content/uploads/2024/12/IDR-Trofeo-Artu-Chiggiato-2025.pdf">Trofeo Artù Chiggiato</a>; boa Excelsior indicativa</td>
+</tr>
+<tr>
+<td>Venezia: torre del CNR</td>
+<td>15,9</td>
+<td>Ispirato al <a href="https://www.compagniadellavela.org/files/compagniadellavela.org/2023/06/Bando-Trofeo-LILT-Ve.pdf">Trofeo LILT</a>; senso di giro scelto per il simulatore</td>
+</tr>
+<tr>
+<td>Caorle: La Cinquanta</td>
+<td>41</td>
+<td><a href="https://www.cnsm.org/wp-content/uploads/2022/10/IDR-La-cinquanta-2022-complete.pdf">Istruzioni di regata 2022</a></td>
+</tr>
+<tr>
+<td>Caorle: La Ottanta</td>
+<td>68</td>
+<td><a href="https://www.cnsm.org/wp-content/uploads/2025/04/IDR-LA-OTTANTA-2025-complete.pdf">Istruzioni di regata 2025</a></td>
+</tr>
+</tbody></table></div>
+<p><strong>Girare una boa.</strong> La scheda Regata dice da che lato va lasciata. Se la passi dal lato sbagliato non conta: torna indietro e girala di nuovo.</p>
+<p><strong>Velocità del tempo.</strong> Con 1× una regata di 41 miglia dura circa 7 ore. A 60× bastano 6–8 minuti, con il timoniere che va alla boa.</p>
+<p><strong>Costa.</strong> A meno di 380 m compare un avviso di fondale basso. Sotto i 90 m la barca tocca e riparte più al largo.</p>
+<h2>Avversari guidati dal computer</h2>
+<p>Nel pannello Regata scegli da 0 a 7 avversari, la loro bravura (facile, media, esperta) e i modelli: tutti come la tua barca, oppure Elan e Comet insieme. Ogni modifica fa ripartire la regata.</p>
+<ul>
+<li><strong>Classifica:</strong> mostra la posizione di tutti e il distacco dalla prima barca. Dopo il tuo arrivo gli altri continuano: accelera il tempo per vedere la classifica finale.</li>
+<li><strong>Tempo compensato:</strong> compare quando corrono i due modelli insieme. Toglie il vantaggio della barca più veloce usando il valore GPH dei certificati ORC: 659,6 secondi per miglio per l’Elan, 736,2 per il Comet.</li>
+<li><strong>Precedenze:</strong> chi è mure a sinistra lascia passare chi è mure a dritta; a pari mure lascia passare chi è sopravvento. Un avviso ti dice a chi tocca. Se tocchi una barca a cui dovevi dare precedenza prendi 30 secondi di penalità.</li>
+<li><strong>Vento sporco:</strong> una barca vicina rallenta e piega il vento che ricevi, fino a circa 170 metri; il capitolo sui rifiuti spiega come. Vale anche per gli avversari quando sei tu a coprirli.</li>
+<li><strong>Nomi:</strong> il nome e la distanza stanno sopra l’albero, e le barche appaiono anche sul plotter. Di notte vedi i loro fanali.</li>
+</ul>
+<p>Gli avversari sono più semplici della tua barca: seguono la polare del loro modello a una quota che dipende dalla bravura, con le raffiche e la corrente del punto in cui si trovano. Non hanno regolazioni delle vele. Le regole sono quelle essenziali: mancano, per esempio, lo spazio in boa e le proteste.</p>
+<h2>Avanzamento lungo il vento e layline</h2>
+<p>Di bolina e in poppa la distanza in linea retta inganna, perché la boa si raggiunge a bordi. I pannelli Regata e Plotter danno quindi anche le misure lungo la direzione del vento.</p>
+<ul>
+<li><strong>Boa misurata lungo il vento:</strong> quanto manca alla boa contando solo l’avanzamento verso il vento, o sottovento se il lato è in poppa. Compare anche in alto a sinistra, sopra la scena.</li>
+<li><strong>Fatti lungo il vento:</strong> quanto hai guadagnato dall’inizio del lato, in distanza e in percentuale.</li>
+<li><strong>Strada che resta con i bordi:</strong> le miglia da percorrere davvero, navigando ai migliori angoli.</li>
+<li><strong>Alla layline:</strong> il tempo che manca, sulle mure attuali, al punto in cui puoi virare o strambare e arrivare diretto alla boa. Se la superi leggi “oltre la layline”.</li>
+<li><strong>Lungo il vento, in classifica:</strong> quanto ogni avversario è avanti o dietro rispetto a te nella direzione del vento.</li>
+</ul>
+<p>Il pulsante Layline, o il tasto Y, mostra e nasconde le due linee sul plotter e sull’acqua: verde quella da percorrere mure a dritta, rossa quella mure a sinistra. Il pulsante Linea di pari avanzamento disegna la perpendicolare al vento che passa per la tua barca: chi sta oltre la linea, dalla parte della boa, è più avanti di te.</p>
+<p>Le misure usano il vento medio dell’ultimo minuto circa, gli angoli migliori della polare, lo scarroccio e la corrente. Se il vento gira, le linee si spostano. Nei lati al traverso il vento non misura l’avanzamento e conta la distanza dalla boa.</p>
+<h2>La Duecento</h2>
+<p>Caorle, foranea di Grado, giro dell’isola di Sansego in senso orario e ritorno: circa 200 miglia. Boe, isola e zona vietata vengono dalle <a href="https://www.cnsm.org/wp-content/uploads/2025/04/IDR-LA-DUECENTO-2025.pdf">istruzioni di regata 2025</a>.</p>
+<ul>
+<li><strong>Durata:</strong> nelle prove il timoniere automatico ha impiegato tra 27 e 47 ore di regata, secondo il vento. Con il tempo a 60× sono tra 27 e 47 minuti; a 240× molto meno, ma su un dispositivo poco potente può rallentare.</li>
+<li><strong>Zona vietata:</strong> il canale di navigazione commerciale è segnato in viola sulla carta. Se ci entri ricevi un avviso: in regata la penalità è del 40% del punteggio.</li>
+<li><strong>Passaggi lungo l’Istria:</strong> Parenzo, Rovigno, Brioni, Porer e l’angolo del canale servono solo a guidare la rotta. Non sono boe e nelle istruzioni di regata non ci sono.</li>
+<li><strong>Sansego:</strong> si lascia a dritta. Passa a est dell’isola, girale attorno da sud e risali a ovest.</li>
+<li><strong>Vento:</strong> resta quello che hai scelto per tutta la regata, salvo raffiche e piccoli salti. Puoi cambiarlo tu dal pannello Meteo.</li>
+</ul>
+<p>La costa dell’Istria a sud di Parenzo e delle isole viene da OpenStreetMap. Le quote dei rilievi in quella zona sono stimate.</p>
+<h2>Barca fantasma</h2>
+<p>È la tua stessa barca, condotta dal computer senza errori: parte con te e si vede in trasparenza. Accendila dal pannello Regata o con il tasto H. Se la accendi a regata iniziata, parte dal punto in cui sei; il pulsante Riparti insieme da qui la riporta da te quando vuoi.</p>
+<ul>
+<li><strong>Distacco:</strong> quanti secondi sei avanti o indietro, calcolati sul tempo che manca all’arrivo e non sulla distanza.</li>
+<li><strong>Adesso:</strong> il consiglio del momento, per esempio “Stringi troppo: poggia da 36° a 41°”.</li>
+<li><strong>Dove hai perso tempo:</strong> i secondi persi divisi in manovre, velocità, angolo al vento, scelta del bordo e vento sporco.</li>
+<li><strong>Ultimi errori:</strong> gli episodi più recenti, con l’ora di regata e il tempo costato.</li>
+</ul>
+<p>Il fantasma naviga alla massima velocità misurata sulla barca simulata con le vele regolate al meglio, tiene gli angoli migliori, vira quando il vento favorisce l’altro bordo e non sbaglia le layline. Conosce il vento del momento, non quello futuro, quindi in teoria si può battere. Non ha collisioni e non risente del vento sporco. Le voci dell’analisi sono stime: la loro somma può differire dal distacco.</p>
+<h2>Raffiche e vento sporco sull’acqua</h2>
+<p>Sono due viste separate, spente all’inizio. I pulsanti stanno nei pannelli Meteo e Plotter; quello del vento sporco anche in Regata, sotto Avversari.</p>
+<ul>
+<li><strong>Raffiche (tasto V):</strong> l’acqua è scura e striata, con un bordo chiaro, dove il vento è più forte, e più pallida dove cala. Le chiazze scorrono sottovento e sono le stesse raffiche che spingono la barca. Sul plotter appaiono come zone più scure, o più chiare con la carta notturna.</li>
+<li><strong>Previsione:</strong> il testo sotto i pulsanti dice quando arriva la prossima raffica o il prossimo calo sulla tua rotta, fino a due minuti.</li>
+<li><strong>Vento sporco (tasto O):</strong> un velo sull’acqua che segue il vento apparente di ogni barca. È arancio per gli avversari, azzurro per la tua barca, rosso per quella che ti disturba di più e verde dove l’aria ti aiuta. I colori valgono per chi naviga sulle tue mure. In alto a sinistra leggi di chi sono i rifiuti, quanto vento perdi e i gradi di scarso.</li>
+</ul>
+<p>Se gli avversari sono a zero non ci sono rifiuti. Se le raffiche nel pannello Meteo sono a zero non ci sono chiazze.</p>
+<h3>Come sono calcolati i rifiuti</h3>
+<p>Il modello ha due parti, come negli studi sulle regate tra più barche:</p>
+<ul>
+<li><strong>Un vortice</strong>, legato alla portanza delle vele, che piega il vento. Di bolina chi sta nella scia sulle stesse mure prende uno scarso; chi sta poco avanti e sottovento prende un leggero buono.</li>
+<li><strong>Una scia</strong>, legata alla resistenza delle vele, che rallenta il vento e si allarga con la distanza. È molto più forte in poppa e con il gennaker.</li>
+</ul>
+<p>Gli effetti di più barche si sommano.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Distanza nella scia</th>
+<th>VMG perso di bolina</th>
+<th>VMG perso in poppa con gennaker</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12 m</td>
+<td>15%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>25 m</td>
+<td>12%</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>50 m</td>
+<td>8%</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>80 m</td>
+<td>6%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>110 m</td>
+<td>4%</td>
+<td>4%</td>
+</tr>
+</tbody></table></div>
+<p>Sono valori misurati nel simulatore con l’Elan 333 e 12 nodi di vento, restando sempre al centro della scia.</p>
+<p>La forma del modello viene dalla letteratura, per esempio dalla <a href="https://eprints.soton.ac.uk/366587/1/20140622_Corrections_Final_Thesis_TSp_srt_TSp_v01.pdf">tesi di Spenkuch, Southampton</a>. I coefficienti delle vele e l’allargamento della scia per la turbolenza sono stime, non misure su queste barche. Gli studi stessi danno risultati molto diversi tra loro sulla perdita di spinta. Mancano la scia che resta nell’aria dopo una virata e l’effetto dello sbandamento.</p>
+<h2>Distanze tra le barche</h2>
+<p>È una vista ispirata alle riprese di Coppa America. La accendi con il tasto M, con Distanze sulla scena nel pannello Regata o con Distanze nel Plotter.</p>
+<ul>
+<li><strong>Righe sull’acqua:</strong> quelle sottili sono a 100 metri l’una dall’altra, contate dalla boa. Quella bianca spessa passa per la tua barca, quelle colorate per gli avversari confrontati.</li>
+<li><strong>Distacco:</strong> il numero tra due righe dice quanti metri separano le due barche verso la boa.</li>
+<li><strong>Graduatoria:</strong> a sinistra vedi l’ordine e i metri di ritardo da chi è in testa. Chi è su un altro lato del percorso è indicato in boe. Sugli schermi piccoli la graduatoria non compare.</li>
+<li><strong>Barche da confrontare:</strong> chi ti precede e chi ti segue, solo chi è in testa, oppure tutte.</li>
+</ul>
+<p>Il distacco non è la distanza in linea retta. Di bolina e in poppa si misura lungo il vento medio, quindi due barche lontane tra loro ma alla stessa altezza sono alla pari. Nei lati al traverso si misura lungo la rotta del lato. Se la barca fantasma è accesa, compare anche lei. Per vedere bene le righe usa la vista Alto e allontana la visuale.</p>
+<h2>Navigazione notturna</h2>
+<p>In <strong>Meteo → Ora e luci</strong> scegli <strong>Tramonto</strong>, <strong>Notte con la luna</strong> o <strong>Notte senza luna</strong>. Di notte gli strumenti diventano rossi, come si usa a bordo per non perdere l’adattamento al buio.</p>
+<p><strong>Riconoscere un faro.</strong> Conta i lampi e misura il periodo, poi confrontali con la tabella. La scheda Regata elenca i fari in vista con rilevamento e distanza.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Faro</th>
+<th>Luce</th>
+<th>Periodo</th>
+<th>Altezza</th>
+<th>Portata</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://www.wikidata.org/wiki/Q55606573">Caorle</a></td>
+<td>2 lampi bianchi</td>
+<td>6 s</td>
+<td>12 m</td>
+<td>14 miglia</td>
+</tr>
+<tr>
+<td><a href="https://en.wikipedia.org/wiki/Punta_Tagliamento_Lighthouse">Punta Tagliamento</a> (Bibione)</td>
+<td>3 lampi bianchi</td>
+<td>10 s</td>
+<td>22 m</td>
+<td>15 miglia</td>
+</tr>
+<tr>
+<td><a href="https://it.wikipedia.org/wiki/Faro_di_Piave_Vecchia">Piave Vecchia</a> (Jesolo)</td>
+<td>4 lampi bianchi</td>
+<td>24 s</td>
+<td>48 m</td>
+<td>18 miglia</td>
+</tr>
+<tr>
+<td><a href="https://it.wikipedia.org/wiki/Porto_del_Lido">Porto di Lido, diga nord</a></td>
+<td>2 lampi bianchi</td>
+<td>12 s</td>
+<td>26 m</td>
+<td>15 miglia</td>
+</tr>
+<tr>
+<td><a href="https://en.wikipedia.org/wiki/Murano_Lighthouse">Murano</a></td>
+<td>1 lampo bianco</td>
+<td>6 s</td>
+<td>37 m</td>
+<td>20 miglia</td>
+</tr>
+</tbody></table></div>
+<p>Un faro si vede solo se sei dentro la portata e la sua luce è sopra l’orizzonte. Per questo Caorle, che è basso, sparisce a circa 10 miglia.</p>
+<p><strong>Fanali della tua barca.</strong> Rosso a sinistra, verde a dritta, bianco a poppa. Scegli il tricolore in testa d’albero oppure i fanali in coperta: gira la visuale e vedrai cambiare colore secondo il lato.</p>
+<p><strong>Torcia.</strong> Illumina randa e genoa per controllare forma e filetti. Usala per poco.</p>
+<p><strong>Esercizio.</strong> Scegli <strong>Notte senza luna</strong> e il triangolo di Porto Santa Margherita. Spegni <strong>Etichetta della boa</strong> e trova il cancello solo con la sua luce e con il faro di Caorle.</p>
+<h2>Plotter</h2>
+<p>La scheda <strong>Plotter</strong> mostra posizione, rotta e corrente su una carta che di notte diventa scura. Con <strong>Ingrandisci</strong> occupa gran parte dello schermo.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Sulla carta</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Freccia lunga dalla barca</td>
+<td>Dove sarai tra 6 minuti, corrente compresa</td>
+</tr>
+<tr>
+<td>Freccia azzurra</td>
+<td>Direzione e forza della corrente</td>
+</tr>
+<tr>
+<td>Linea sottile dalla prua</td>
+<td>Dove punta la barca</td>
+</tr>
+<tr>
+<td>Linea rossa piena</td>
+<td>Tratto di percorso in corso</td>
+</tr>
+<tr>
+<td>Tratteggi verde e rosso</td>
+<td>Layline: le due rotte che portano alla boa senza altri bordi</td>
+</tr>
+<tr>
+<td>Goccia viola con sigla</td>
+<td>Faro. Fl(2) 6s 12m 14M: 2 lampi ogni 6 secondi, alto 12 metri, portata 14 miglia</td>
+</tr>
+<tr>
+<td>Fascia azzurra lungo la costa</td>
+<td>Zona in cui il simulatore avvisa per fondale basso, non una batimetria</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>Tocca un punto per leggerne coordinate, distanza e rilevamento.</li>
+<li>Trascina per spostarti e premi <strong>Segui</strong> per tornare sulla barca.</li>
+<li>Scegli se tenere in alto il nord o la prua.</li>
+</ul>
+<p><strong>Fuori rotta</strong> è la distanza dalla linea diretta tra due boe. In bolina è normale che cresca, perché stai bordeggiando.</p>
+<h2>Corrente e marea</h2>
+<p>La corrente sposta la barca senza che lo strumento della velocità lo mostri. Confronta <strong>Prua</strong> e <strong>Rotta fondo</strong> sul plotter: la differenza viene da corrente e scarroccio.</p>
+<p>Il modello somma tre effetti:</p>
+<ul>
+<li><strong>Deriva costiera:</strong> circa 0,2 nodi verso sud-ovest lungo la costa, vicina ai 10 cm/s <a href="https://data.cnr.it/data/http:/www.cnr.it/ontology/cnr/individuo/prodotto/ID49150">misurati con i radar davanti a Venezia</a>.</li>
+<li><strong>Vento:</strong> trascina l’acqua in superficie a circa il 2% della sua velocità.</li>
+<li><strong>Marea alle bocche della laguna:</strong> fino a circa 2 nodi al Lido, coerente con il <a href="http://www2.comune.venezia.it/motondoso/pdf/manuale_navigante.pdf">manuale del Comune di Venezia</a>. Al largo si perde in fretta.</li>
+</ul>
+<p>In <strong>Meteo</strong> regoli l’intensità e scegli se la marea entra, esce o è in stanca. Durante la regata la marea cambia da sola, con un ciclo di 12 ore e 25 minuti.</p>
+<h2>Montagne e binocolo</h2>
+<p>Il profilo dei monti cambia lungo il percorso e puoi usare le cime principali come riferimento. Dal mare sono alte solo 1 o 2 gradi: per vederle bene usa la vista <strong>Binocolo</strong> e attiva <strong>Meteo → Nomi delle cime</strong>.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Da</th>
+<th>Cime più evidenti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Caorle</td>
+<td>Monte Cavallo a 333°, Cima dei Preti a 337°, Schiara a 324°</td>
+</tr>
+<tr>
+<td>Venezia</td>
+<td>Monte Cavallo a 4°, Pala di San Martino a 337°, Monte Grappa a 318°</td>
+</tr>
+<tr>
+<td>Grado</td>
+<td>Canin a 5°, Krn a 20°, Triglav a 25°</td>
+</tr>
+</tbody></table></div>
+<p>Con <strong>Visibilità → Foschia</strong> spariscono, come succede spesso d’estate.</p>
+<p>Le cime hanno posizione e quota reali. Le creste tra una cima e l’altra sono invece stimate, quindi il profilo non è una copia esatta.</p>
+<p><strong>Località della costa.</strong> Lo stesso pannello <strong>Visibilità</strong> ha il pulsante per i nomi delle località, con la distanza dalla barca. Compaiono sotto l’orizzonte entro circa 16 miglia con aria tersa, 9 con visibilità normale e 3 con la foschia.</p>
+<h2>Smartphone, tablet e PC</h2>
+<p>Il simulatore si apre dallo stesso link su ogni dispositivo.</p>
+<ul>
+<li><strong>Espandi:</strong> nasconde i pannelli e lascia la scena con timone, Vira e Stramba. Comandi li fa tornare. Da tastiera è il tasto K.</li>
+<li><strong>Smartphone in orizzontale:</strong> parte già con la scena estesa.</li>
+<li><strong>Gesti:</strong> un dito gira la visuale, due dita avvicinano o allontanano. Dalla vista Alto puoi allontanarti molto, per vedere le altre barche e le righe delle distanze.</li>
+<li><strong>Se va a scatti:</strong> la grafica si riduce da sola. Puoi anche abbassarla nel pannello Meteo o diminuire gli avversari.</li>
+</ul>
+<p>Ogni dispositivo ha la sua regata: posizione e impostazioni non passano dall’uno all’altro.</p>
+<h2>Problemi frequenti</h2>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Che cosa succede</th>
+<th>Che cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>La barca è ferma con la prua al vento</td>
+<td>Aspetta: dopo pochi secondi l’equipaggio mette il genoa a collo e la prua poggia. Con 12–20 nodi si riparte in meno di un minuto, con vento debole in circa due</td>
+</tr>
+<tr>
+<td>Sbanda oltre 30°</td>
+<td>Cala il carrello, lasca la randa, prendi una mano</td>
+</tr>
+<tr>
+<td>La % polare è bassa</td>
+<td>Leggi le righe sotto i cursori delle vele</td>
+</tr>
+<tr>
+<td>Il gennaker si sgonfia</td>
+<td>Poggia o cazza la scotta</td>
+</tr>
+<tr>
+<td>La grafica va a scatti</td>
+<td>Meteo → Grafica → Media o Leggera</td>
+</tr>
+</tbody></table></div>
+<h2>Tastiera</h2>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Tasto</th>
+<th>Comando</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A, D o frecce</td>
+<td>Timone</td>
+</tr>
+<tr>
+<td>W, S</td>
+<td>Cazza, lasca la randa</td>
+</tr>
+<tr>
+<td>E, Q</td>
+<td>Cazza, lasca genoa o gennaker</td>
+</tr>
+<tr>
+<td>Z, X</td>
+<td>Carrello randa sopravvento, sottovento</td>
+</tr>
+<tr>
+<td>R, F</td>
+<td>Cazza, lasca il vang</td>
+</tr>
+<tr>
+<td>T, G, N</td>
+<td>Vira, stramba, issa o ammaina gennaker</td>
+</tr>
+<tr>
+<td>L</td>
+<td>Torcia</td>
+</tr>
+<tr>
+<td>C, Spazio</td>
+<td>Cambia vista, pausa</td>
+</tr>
+<tr>
+<td>J, U</td>
+<td>Cazza, lasca la mura del gennaker</td>
+</tr>
+<tr>
+<td>H</td>
+<td>Barca fantasma</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>Layline</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Distanze tra le barche</td>
+</tr>
+<tr>
+<td>V, O</td>
+<td>Raffiche, vento sporco</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Nasconde o mostra i comandi</td>
+</tr>
+</tbody></table></div>
+<h2>Limiti</h2>
+<p><strong>Non usare simulatore e carta per navigare davvero.</strong> Mancano fondali, traffico e luci di porti e canali. La corrente è un modello con valori tipici, non una previsione.</p>
+<ul>
+<li>Le velocità sono tarate su <a href="https://github.com/jieter/orc-data">certificati ORC</a>: lo scarto medio in vento costante è di circa 0,15 nodi.</li>
+<li>L’effetto di carrelli, vang, drizze, mura del gennaker e terzaroli è una stima ragionevole, non una misura.</li>
+<li>Le luci delle boe sono plausibili ma non verificate. Per quelle reali usa l’Elenco dei fari e gli Avvisi ai naviganti.</li>
+</ul>
+<h2>Account e tempi</h2>
+<p>Per navigare non serve un account. Se ti registri con <strong>Entra o registrati</strong>, sopra i pannelli, il tuo nickname compare in classifica e a ogni arrivo il sito salva il tuo tempo migliore per percorso e barca.</p>
+<p>I tempi si confrontano con un <strong>indice</strong>: il tempo impiegato diviso per quello teorico con quel vento. 100% è la navigazione perfetta. Se cambi il vento durante la regata il tempo non viene salvato.</p>
+
+<p style="margin-top:48px;opacity:.75">© 2026 MdM</p></main></body></html>
