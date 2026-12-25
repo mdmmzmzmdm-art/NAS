@@ -57,6 +57,47 @@
 <p><strong>Bussola.</strong> La rosa gira e la linea rossa in alto resta ferma: il numero al centro è la prua. Il triangolo giallo è la direzione della prossima boa, il cerchietto azzurro la rotta sul fondo. Se il cerchietto si allontana dalla linea rossa, corrente e scarroccio ti stanno spostando. Al binocolo il numero indica dove stai guardando, utile per rilevare fari e cime. Le direzioni sono riferite al nord geografico, senza declinazione magnetica. Due bussole sono montate anche sulla tuga: le vedi dalla vista <strong>Timone</strong> abbassando lo sguardo.</p>
 <p><strong>Viste.</strong> I pulsanti a destra portano la visuale a poppa, al timone, di fianco e dall’alto, oppure al binocolo. Dal timone vedi quello che vedrebbe chi porta la barca.</p>
 <p><strong>Mare.</strong> Le chiazze più scure sono raffiche in arrivo: ti danno qualche secondo per prepararti.</p>
+<p><strong>Schede.</strong> I comandi sono divisi in otto schede.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Scheda</th>
+<th>Che cosa ci trovi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Vele</td>
+<td>Timoniere, manovre e regolazioni</td>
+</tr>
+<tr>
+<td>Regata</td>
+<td>Percorso, avversari, classifica, barca fantasma, velocità del tempo</td>
+</tr>
+<tr>
+<td>Plotter</td>
+<td>Carta, posizione, corrente, layline</td>
+</tr>
+<tr>
+<td>Punto</td>
+<td>Navigazione libera, rilevamenti, scuola, diario di bordo</td>
+</tr>
+<tr>
+<td>Motore</td>
+<td>Manovre in porto e ormeggio</td>
+</tr>
+<tr>
+<td>Meteo</td>
+<td>Vento, mare, corrente, ora, visibilità, qualità della grafica</td>
+</tr>
+<tr>
+<td>Polare</td>
+<td>Velocità confrontata con il certificato</td>
+</tr>
+<tr>
+<td>Barca</td>
+<td>Dati della barca e tasti</td>
+</tr>
+</tbody></table></div>
 <h2>Timone e manovre</h2>
 <p>Puoi timonare a mano o lasciare fare al timoniere, che ha tre modi.</p>
 <div class="t"><table>
@@ -445,7 +486,7 @@
 </ul>
 <p>In <strong>Meteo</strong> regoli l’intensità e scegli se la marea entra, esce o è in stanca. Durante la regata la marea cambia da sola, con un ciclo di 12 ore e 25 minuti.</p>
 <h2>Montagne e binocolo</h2>
-<p>Il profilo dei monti cambia lungo il percorso e puoi usare le cime principali come riferimento. Dal mare sono alte solo 1 o 2 gradi: per vederle bene usa la vista <strong>Binocolo</strong> e attiva <strong>Meteo → Nomi delle cime</strong>.</p>
+<p>Il profilo dei monti cambia lungo il percorso e puoi usare le cime principali come riferimento. Dal mare sono alte solo 1 o 2 gradi: per vederle bene usa la vista <strong>Binocolo</strong>, dove i nomi compaiono da soli. Nelle altre viste li accendi con <strong>Meteo → Nomi delle cime</strong>.</p>
 <div class="t"><table>
 <thead>
 <tr>
@@ -469,13 +510,153 @@
 <p>Con <strong>Visibilità → Foschia</strong> spariscono, come succede spesso d’estate.</p>
 <p>Le cime hanno posizione e quota reali. Le creste tra una cima e l’altra sono invece stimate, quindi il profilo non è una copia esatta.</p>
 <p><strong>Località della costa.</strong> Lo stesso pannello <strong>Visibilità</strong> ha il pulsante per i nomi delle località, con la distanza dalla barca. Compaiono sotto l’orizzonte entro circa 16 miglia con aria tersa, 9 con visibilità normale e 3 con la foschia.</p>
+<h2>Navigazione libera e punto nave</h2>
+<p>Il pannello <strong>Punto</strong> serve a due cose: uscire dalla regata e navigare dove vuoi, e capire dove sei guardando la costa.</p>
+<p><strong>Navigazione libera.</strong> Scegli da dove parti e premi <strong>Parti</strong>. Niente boe, avversari o classifica. I punti di rotta si mettono sul plotter: tocca la carta, poi <strong>Aggiungi punto di rotta qui</strong>; il timoniere li segue in ordine.</p>
+<p><strong>Senza GPS.</strong> Con <strong>Spegni il GPS</strong> il plotter mostra la posizione stimata con prua e log, che non conosce corrente e scarroccio. La correggi facendo il punto.</p>
+<h3>Come si prende un rilevamento</h3>
+<ol>
+<li>Premi <strong>Inquadra</strong> accanto a un faro, un campanile o una cima, oppure cercalo trascinando il binocolo. Le tacche del mirino valgono un grado.</li>
+<li>Scegli il tipo e premi <strong>Rileva</strong>, o il tasto B. La lettura è al grado, con un piccolo errore dovuto al mare.</li>
+<li>Con abbastanza rilevamenti premi <strong>Fai il punto</strong>, o il tasto P.</li>
+<li><strong>Verifica con la posizione vera</strong> dice di quanto hai sbagliato e la causa probabile. Rette, punto fatto e punto vero restano sul plotter.</li>
+</ol>
+<h3>Scuola di rilevamento</h3>
+<p>Otto tappe guidate. Ognuna ti mette nel posto giusto, spegne il GPS e controlla il risultato.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Tappa</th>
+<th>Che cosa impari</th>
+<th>Errore tipico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rilevamento semplice</td>
+<td>Un punto cospicuo dà una retta</td>
+<td>Credere che dica dove sei sulla retta</td>
+</tr>
+<tr>
+<td>Due rilevamenti</td>
+<td>Due rette si incrociano dove sei</td>
+<td>Incrocio troppo stretto</td>
+</tr>
+<tr>
+<td>Tre rilevamenti</td>
+<td>La terza retta controlla le altre</td>
+<td>Triangolo grande</td>
+</tr>
+<tr>
+<td>Allineamento</td>
+<td>Due punti in fila danno una retta senza bussola</td>
+<td>Prenderla prima che siano in fila</td>
+</tr>
+<tr>
+<td>Polare: 45° e traverso</td>
+<td>La strada fatta tra 45° e 90° è la distanza dal punto</td>
+<td>Cambiare rotta nel frattempo</td>
+</tr>
+<tr>
+<td>Rilevamento trasportato</td>
+<td>Lo stesso punto rilevato due volte</td>
+<td>Corrente e scarroccio</td>
+</tr>
+<tr>
+<td>Rilevamento e distanza</td>
+<td>L’altezza di una torre dà la distanza: miglia = 1,856 × metri ÷ primi</td>
+<td>Torre lontana, angolo piccolo</td>
+</tr>
+<tr>
+<td>Prova finale</td>
+<td>Scegli tu il metodo, senza aiuto mira</td>
+<td>Confondere due punti</td>
+</tr>
+</tbody></table></div>
+<p>Le cime sono belle da rilevare ma lontane: a 40 miglia un grado di errore vale circa 1.300 metri. Per il punto usa fari e campanili vicini.</p>
+<p>Le direzioni sono riferite al nord geografico, senza declinazione né deviazione. Le posizioni dei campanili vengono da fonti pubbliche e sono precise a qualche decina di metri.</p>
+<h2>Motore e ormeggio</h2>
+<p>Nel pannello <strong>Motore</strong> scegli una prova e premi <strong>Inizia</strong>: vele giù, parabordi fuori, porto di fantasia. <strong>Torna a vela</strong> riporta al percorso di prima.</p>
+<h3>Che cosa fa muovere la barca</h3>
+<ul>
+<li><strong>Evolutivo.</strong> L’elica spinge anche di lato. Con elica destrorsa, a marcia indietro la poppa va a sinistra; in avanti va a dritta, molto meno. Si sente di più da fermi e svanisce prendendo velocità.</li>
+<li><strong>Getto sul timone.</strong> A marcia avanti l’acqua dell’elica investe il timone: un colpo deciso fa ruotare la barca prima che avanzi. A marcia indietro il getto non arriva e il timone lavora solo quando la barca si muove.</li>
+<li><strong>Vento.</strong> Scafo, albero e genoa avvolto fanno scadere per prima la prua.</li>
+<li><strong>Cime e parabordi.</strong> Le cime tirano soltanto; i parabordi assorbono i contatti lenti, le botte vengono contate.</li>
+</ul>
+<p>La pianta mostra queste forze con frecce colorate, il punto attorno a cui la barca ruota e, tratteggiata, la posizione prevista nei prossimi 9 secondi.</p>
+<h3>Le prove</h3>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Prova</th>
+<th>Che cosa si impara</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conosci la tua barca</td>
+<td>Da che parte va la poppa a marcia indietro</td>
+</tr>
+<tr>
+<td>Girare sul posto</td>
+<td>Invertire la rotta in un canale di 17 metri</td>
+</tr>
+<tr>
+<td>All’inglese</td>
+<td>Affiancarsi usando l’evolutivo per chiudere la poppa</td>
+</tr>
+<tr>
+<td>Di poppa, con la trappa</td>
+<td>Entrare a marcia indietro tra due barche</td>
+</tr>
+<tr>
+<td>Tra le briccole</td>
+<td>Entrare di poppa tra i pali, con quattro cime</td>
+</tr>
+<tr>
+<td>Uscire con lo spring</td>
+<td>Staccare la poppa con il vento che schiaccia in banchina</td>
+</tr>
+<tr>
+<td>Porto libero</td>
+<td>Provare quello che vuoi</td>
+</tr>
+</tbody></table></div>
+<h3>Trasmissione ed elica</h3>
+<p>Scegli quelle della tua barca. Con <strong>linea d’asse</strong> l’evolutivo è forte, con <strong>saildrive</strong> debole. Se la tua elica è <strong>sinistrorsa</strong> gli effetti si invertono. Il cursore <strong>Forza dell’evolutivo</strong> serve ad avvicinarsi al comportamento della tua barca.</p>
+<p>Le forze sono stimate da potenza e dimensioni, non misurate su un esemplare.</p>
+<h3>Comandi in porto</h3>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Tasto</th>
+<th>Azione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W, S</td>
+<td>Leva motore avanti, indietro</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Folle</td>
+</tr>
+<tr>
+<td>A, D</td>
+<td>Timone a sinistra, a dritta (resta dove lo lasci)</td>
+</tr>
+<tr>
+<td>Z</td>
+<td>Timone al centro</td>
+</tr>
+</tbody></table></div>
+<p>Le cime si danno dal pannello quando una bitta è a meno di 4 metri e la barca è quasi ferma. Poi puoi cazzarle, lascarle o mollarle.</p>
 <h2>Smartphone, tablet e PC</h2>
 <p>Il simulatore si apre dallo stesso link su ogni dispositivo.</p>
 <ul>
 <li><strong>Espandi:</strong> nasconde i pannelli e lascia la scena con timone, Vira e Stramba. Comandi li fa tornare. Da tastiera è il tasto K.</li>
 <li><strong>Smartphone in orizzontale:</strong> parte già con la scena estesa.</li>
 <li><strong>Gesti:</strong> un dito gira la visuale, due dita avvicinano o allontanano. Dalla vista Alto puoi allontanarti molto, per vedere le altre barche e le righe delle distanze.</li>
-<li><strong>Se va a scatti:</strong> la grafica si riduce da sola. Puoi anche abbassarla nel pannello Meteo o diminuire gli avversari.</li>
+<li><strong>Se va a scatti:</strong> con <strong>Meteo → Grafica → Automatica</strong> la risoluzione scende quando la scena rallenta e risale quando c’è margine. Sotto il menu leggi immagini al secondo e risoluzione. Aiutano anche aprire il link nel browser invece che dentro un’altra app, togliere il risparmio energetico e ridurre gli avversari.</li>
 </ul>
 <p>Ogni dispositivo ha la sua regata: posizione e impostazioni non passano dall’uno all’altro.</p>
 <h2>Problemi frequenti</h2>
@@ -504,7 +685,7 @@
 </tr>
 <tr>
 <td>La grafica va a scatti</td>
-<td>Meteo → Grafica → Media o Leggera</td>
+<td>Meteo → Grafica → Automatica; se non basta, Leggera</td>
 </tr>
 </tbody></table></div>
 <h2>Tastiera</h2>
@@ -548,20 +729,16 @@
 <td>Cambia vista, pausa</td>
 </tr>
 <tr>
+<td>B, P</td>
+<td>Binocolo e rilevamento, fai il punto</td>
+</tr>
+<tr>
 <td>J, U</td>
 <td>Cazza, lasca la mura del gennaker</td>
 </tr>
 <tr>
-<td>H</td>
-<td>Barca fantasma</td>
-</tr>
-<tr>
-<td>Y</td>
-<td>Layline</td>
-</tr>
-<tr>
-<td>M</td>
-<td>Distanze tra le barche</td>
+<td>H, Y, M</td>
+<td>Barca fantasma, layline, distanze tra le barche</td>
 </tr>
 <tr>
 <td>V, O</td>
@@ -575,7 +752,8 @@
 <h2>Limiti</h2>
 <p><strong>Non usare simulatore e carta per navigare davvero.</strong> Mancano fondali, traffico e luci di porti e canali. La corrente è un modello con valori tipici, non una previsione.</p>
 <ul>
-<li>Le velocità sono tarate su <a href="https://github.com/jieter/orc-data">certificati ORC</a>: lo scarto medio in vento costante è di circa 0,15 nodi.</li>
+<li>Le velocità sono tarate su <a href="https://github.com/jieter/orc-data">certificati ORC</a>: con vele regolate al meglio e vento costante lo scarto medio è di circa 0,10 nodi, quello peggiore di circa 0,4. Il certificato va da 6 a 20 nodi: sotto i 6 il valore è proporzionale, sopra i 20 resta quello dei 20 nodi, quindi lì la % polare vale poco.</li>
+<li>La polare descrive una barca ideale. In mare vele usate, carena sporca, onda ed equipaggio fanno andare più piano: per stimare i tempi di una regata vera applica una riduzione.</li>
 <li>L’effetto di carrelli, vang, drizze, mura del gennaker e terzaroli è una stima ragionevole, non una misura.</li>
 <li>Le luci delle boe sono plausibili ma non verificate. Per quelle reali usa l’Elenco dei fari e gli Avvisi ai naviganti.</li>
 </ul>
