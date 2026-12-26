@@ -1,6 +1,6 @@
 # Simulatore di vela Alto Adriatico
 
-Simulatore 3D nel browser, con registrazione tramite nickname e classifica dei tempi. Funziona su Netlify; il codice sta su GitHub.
+Simulatore 3D nel browser, con regate in compagnia, registrazione tramite nickname e classifica dei tempi. Funziona su Netlify; il codice sta su GitHub.
 
 ## Metterlo online
 
@@ -24,6 +24,7 @@ Da quel momento ogni modifica caricata su GitHub aggiorna il sito da sola.
 | `src/account.mjs` | Finestre di accesso, nickname e tempi. Dopo una modifica: `npm run build` |
 | `src/comune.mjs` | Regole sui nickname, elenco di percorsi e barche |
 | `netlify/functions/` | Salvataggio di nickname e tempi, eliminazione dell'account |
+| `netlify/functions/regate.mjs` | Regate in compagnia: posizioni delle barche, conservate per pochi secondi nell'archivio `regate` |
 | `test/server.mjs` | Prova locale con un finto servizio di accesso |
 
 Email e password stanno in Netlify Identity. Nickname e tempi stanno in Netlify Blobs, nell'archivio `vela`.
@@ -34,7 +35,7 @@ Per provarlo sul tuo computer serve Node 22: `npm install`, poi `npm test` per i
 
 - I tempi li calcola il browser di chi gioca. Il server scarta quelli impossibili, ma chi sa programmare può inviarne di falsi.
 - La classifica legge al massimo 300 giocatori per ogni percorso e barca.
-- Ognuno corre contro il computer: non è una regata dal vivo tra più persone.
+- **Regate in compagnia:** fino a 8 persone insieme, senza account. Ogni dispositivo chiama il server circa ogni secondo e mezzo mentre corre, quindi consuma crediti Netlify: controlla l'uso nel tuo pannello se le regate sono tante. I tempi di queste regate non entrano nella classifica.
 
 ## Fonti e licenze
 
