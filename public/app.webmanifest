@@ -1,0 +1,19 @@
+{
+  "name": "Simulatore di vela Alto Adriatico",
+  "short_name": "Vela Adriatico",
+  "description": "Simulatore di vela 3D: regate tra Caorle, Venezia, Sansego e le Tremiti, punto nave e manovre in porto.",
+  "lang": "it",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d5364",
+  "theme_color": "#062a35",
+  "categories": ["games", "sports", "education"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-piena-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

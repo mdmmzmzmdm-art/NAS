@@ -19,7 +19,7 @@ async function identity(req, via) {
   if (via.startsWith('/admin/users/') && req.method === 'DELETE') { for (const [k, u] of U) if (u.id === via.slice(13)) U.delete(k); return j({}); }
   return j({ msg: 'non previsto ' + via }, 404);
 }
-const TIPI = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain', '.pdf': 'application/pdf' }, csp = (await readFile(new URL('../netlify.toml', import.meta.url), 'utf8')).match(/Content-Security-Policy = "(.+)"/)[1];
+const TIPI = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain', '.pdf': 'application/pdf', '.png': 'image/png', '.webmanifest': 'application/manifest+json' }, csp = (await readFile(new URL('../netlify.toml', import.meta.url), 'utf8')).match(/Content-Security-Policy = "(.+)"/)[1];
 async function rispondi(req) {
   const url = new URL(req.url), p = url.pathname; if (p.startsWith('/.netlify/identity')) return identity(req, p.slice(18));
   const f = F.find(m => m.config.path === p && m.config.method.includes(req.method));

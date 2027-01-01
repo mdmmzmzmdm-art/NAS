@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { verifyRequestOrigin } from '@netlify/identity';
 import { posti, errore, corpo } from '../../src/server.mjs';
-import { pulisci, PERCORSI } from '../../src/comune.mjs';
+import { pulisci, PERCORSI, BARCHE } from '../../src/comune.mjs';
 // Regate in compagnia: una sola chiamata scrive la propria posizione e legge quella degli altri. Non serve un account.
 // I dati durano pochi secondi: "l/" chi aspetta o cerca una regata, "g/<codice>/" chi sta correndo
 export const config = { path: '/api/regate', method: ['POST'], rateLimit: { windowLimit: 400, windowSize: 60, aggregateBy: ['ip', 'domain'] } };
@@ -10,7 +10,7 @@ const VIVO = 15e3, VECCHIO = 60e3, cod = s => typeof s === 'string' && /^[a-z0-9
 function filtra(o) {
   if (!o || typeof o !== 'object' || o.v !== 1) return null; const nick = pulisci(o.nick).replace(/[^\p{L}\p{N} ._-]/gu, '').slice(0, 16); if (!nick) return null;
   const sp = o.sp && typeof o.sp === 'object' && Object.hasOwn(PERCORSI, o.sp.id) ? { id: o.sp.id, ...Object.fromEntries(['tws', 'twd', 'gust', 'sea', 'cur', 'th', 'sm'].map(k => [k, num(o.sp[k])])) } : null;
-  return { v: 1, ve: typeof o.ve === 'string' && /^\d{1,3}\.\d{1,3}$/.test(o.ve) ? o.ve : null, nick, boat: o.boat === 'comet' ? 'comet' : 'elan', g: cod(o.g), host: o.host === true, sp, gr: Array.isArray(o.gr) ? o.gr.filter(x => typeof x === 'string' && ID.test(x)).slice(0, 8) : null, rt: num(o.rt), s: Array.isArray(o.s) && o.s.length === 9 ? o.s.map(num) : null };
+  return { v: 1, ve: typeof o.ve === 'string' && /^\d{1,3}\.\d{1,3}$/.test(o.ve) ? o.ve : null, nick, boat: Object.hasOwn(BARCHE, o.boat) ? o.boat : 'elan', g: cod(o.g), host: o.host === true, sp, gr: Array.isArray(o.gr) ? o.gr.filter(x => typeof x === 'string' && ID.test(x)).slice(0, 8) : null, rt: num(o.rt), s: Array.isArray(o.s) && o.s.length === 9 ? o.s.map(num) : null };
 }
 export default async req => {
   try { verifyRequestOrigin(req); } catch { return errore(403, 'Richiesta non ammessa.'); }

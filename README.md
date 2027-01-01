@@ -21,6 +21,7 @@ Da quel momento ogni modifica caricata su GitHub aggiorna il sito da sola.
 | Cartella | Contenuto |
 | --- | --- |
 | `public/` | Il sito: simulatore (`sim.js`), manuale come pagina e in PDF (`manuale-simulatore-vela.pdf`), privacy, caratteri |
+| `public/app.webmanifest`, `public/app.js`, `public/sw.js`, `public/icone/` | Installazione come app e uso senza rete |
 | `src/account.mjs` | Finestre di accesso, nickname e tempi. Dopo una modifica: `npm run build` |
 | `src/comune.mjs` | Regole sui nickname, elenco di percorsi e barche |
 | `netlify/functions/` | Salvataggio di nickname e tempi, eliminazione dell'account |
